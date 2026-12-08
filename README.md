@@ -1,7 +1,8 @@
 # CMake Static vs Shared Library Link Timing Demo (Windows / MSVC)
 
 This small project demonstrates the difference between building a static library
-and building a DLL that calls another library.
+and building a DLL that calls another library.  
+That means why generate B.dll not need link A.lib?
 
 ## Project layout
 
